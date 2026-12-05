@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.highwayrush.vicecity'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.highwayrush.vicecity'
+        minSdk 23
+        targetSdk 35
+        versionCode 6
+        versionName '0.6.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+}
